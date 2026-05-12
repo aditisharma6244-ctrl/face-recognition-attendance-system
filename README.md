@@ -29,8 +29,6 @@ This project reduces manual attendance work, improves accuracy, and saves time i
 - Machine Learning Concepts
 
 ## Project Structure
-
-```plaintext
 Face_Recognition_Project/
 │
 ├── attendance/
@@ -53,18 +51,12 @@ Face_Recognition_Project/
 ## Installation
 
 ### Clone the Repository
-
-```bash
 git clone https://github.com/aditisharma6244-ctrl/face-recognition-attendance-system.git
 
 ### Move to Project Directory
-
-```bash
 cd face-recognition-attendance-system
 
 ### Install Required Libraries
-
-```bash
 pip install -r requirements.txt
 
 ## Requirements
@@ -78,10 +70,7 @@ pip install -r requirements.txt
 
 
 ## Run the Project
-
-```bash
 python main.py
-
 
 ## Applications
 
@@ -131,8 +120,5 @@ The Face Recognition Attendance System provides an efficient and automated solut
 GitHub:
 https://github.com/aditisharma6244-ctrl
 
----
-
 ## License
-
 This project is created for educational and learning purposes.
